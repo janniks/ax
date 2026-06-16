@@ -1,29 +1,45 @@
 {
-  "compiled_at": "2026-06-12T08:14:49.510Z",
+  "compiled_at": "2026-06-16T05:00:46.699Z",
   "window_days": 30,
   "boards": {
     "tokens": [
       {
         "login": "Necmttn",
-        "value": 19473486824
+        "value": 23662347088
+      },
+      {
+        "login": "Dariia-Smyrnova",
+        "value": 2298311178
       }
     ],
     "sessions": [
       {
         "login": "Necmttn",
-        "value": 2005
+        "value": 2158
+      },
+      {
+        "login": "Dariia-Smyrnova",
+        "value": 432
       }
     ],
     "streak": [
       {
+        "login": "Dariia-Smyrnova",
+        "value": 9
+      },
+      {
         "login": "Necmttn",
-        "value": 6
+        "value": 2
       }
     ],
     "cost": [
       {
         "login": "Necmttn",
-        "value": 22648.173916399996
+        "value": 23891.543925700003
+      },
+      {
+        "login": "Dariia-Smyrnova",
+        "value": 2541.8087257
       }
     ]
   }
